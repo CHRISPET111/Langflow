@@ -1,0 +1,121 @@
+{
+  "Data": {
+    "Meta": {
+      "command": "",
+      "phase": "",
+      "state": "",
+      "mode": ""
+    },
+    "Message": {
+      "RequestData": {
+        "metaInfo": {
+          "conversation": "",
+          "request_id": "",
+          "no": "",
+          "source": "",
+          "type": "",
+          "origin": "",
+          "object": "",
+          "format": "",
+          "mode": ""
+        },
+        "messageData": {
+          "id": "",
+          "user_id": "",
+          "content": "",
+          "data": ""
+        },
+        "senderData": {
+          "id": "",
+          "first_name": "",
+          "last_name": "",
+          "usernahme": "",
+          "phone": ""
+        }
+      },
+      "ResponseData": {
+        "metaInfo": {
+          "origin": "",
+          "source": "",
+          "type": "",
+          "format": "",
+          "mode": "",
+          "completion_tokens": "",
+          "prompt_tokens": "",
+          "total_tokens": "",
+          "completion_tokens_details": "",
+          "prompt_tokens_details": ""
+        },
+        "messageData": {
+          "content": "",
+          "payload": "",
+          "date": ""
+        },
+        "responseSenderData": {
+          "id": "",
+          "phone": ""
+        }
+      }
+    },
+    "Conversation": {
+      "history": "",
+      "context": {
+        "routing": {
+          "relation": "",
+          "relation_analysis": ""
+        },
+        "semantics": {
+          "topic": "",
+          "proposition": "",
+          "intention": "",
+          "intention_analysis": ""
+        },
+        "pragmatics": {
+          "speech_act_type": "",
+          "implicature": "",
+          "deixis": ""
+        },
+        "syntax": {
+          "sentence_structure": "",
+          "voice": ""
+        },
+        "emotion": {
+          "tone": "",
+          "polarity": "",
+          "bias": "",
+          "emotion_analysis": ""
+        },
+        "text_coherence": {
+          "anaphora": "",
+          "function_in_text": "",
+          "rhetorical_devices": ""
+        },
+        "question_form": {
+          "w_question_form": "",
+          "w_question_form_analysis": ""
+        },
+        "mode": {
+          "modus": "",
+          "mode_analysis": ""
+        }
+      },
+      "knowledge": ""
+    },
+    "UserData": {
+      "id": "",
+      "first_name": "",
+      "last_name": "",
+      "title": "",
+      "gender": "",
+      "rentenart": "",
+      "phone": "",
+      "last_activity": ""
+    },
+    "Behaviour": {
+      "emotion": "",
+      "persona": "",
+      "duktus": ""
+    },
+    "Logs": {}
+  }
+}
